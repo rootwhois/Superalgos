@@ -2,12 +2,7 @@ name: Build/release Binaries
 
 
 on: 
-  release:
-    types: 
-      - published
-
   workflow_dispatch:
-
 jobs:
   build-release:
     if: github.repository == 'superalgos/superalgos'
